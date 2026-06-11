@@ -3,12 +3,12 @@
     <channel>
         <title>Slacking</title>
         <item>
-            <title>0.3.3</title>
-            <pubDate>Thu, 11 Jun 2026 13:07:21 -0700</pubDate>
-            <sparkle:version>0.3.3</sparkle:version>
-            <sparkle:shortVersionString>0.3.3</sparkle:shortVersionString>
+            <title>0.3.4</title>
+            <pubDate>Thu, 11 Jun 2026 14:42:27 -0700</pubDate>
+            <sparkle:version>0.3.4</sparkle:version>
+            <sparkle:shortVersionString>0.3.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/petercai0131/slacking-releases/releases/download/v0.3.3/SlackingDesk.dmg" length="4540397" type="application/octet-stream" sparkle:edSignature="gorJ7qZQ93tYyyWQXRc8yenyzZsJ3O+R+yzc2MpsQo4tdpM0oWhJjiUllOq7Zwtz00+FDD0L7l/qE6Sgx/P7Dw=="/>
+            <enclosure url="https://github.com/petercai0131/slacking-releases/releases/download/v0.3.4/SlackingDesk.dmg" length="4552480" type="application/octet-stream" sparkle:edSignature="MnLIOXbKhop6/ZABJf1Y6Y97Ri5l6XHZO4hWe3qNhBxiQQKUle448ioH163W7XOF3svpzliH/IXHNLg7uvVxDg=="/>
         </item>
     </channel>
 </rss>
